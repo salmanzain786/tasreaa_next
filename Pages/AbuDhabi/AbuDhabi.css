@@ -1,0 +1,404 @@
+.how-it-works {
+  margin-top: 70px;
+}
+.how-it-works .step-boxes {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* height: 100%; */
+  margin-top: 30px;
+}
+
+.how-it-works .section-title {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 0px;
+  font-family: "alexandria", sans-serif;
+  color: #000000;
+}
+
+.how-it-works .step-description {
+  background: #edfbf5;
+  padding: 30px;
+  border-radius: 30px;
+  display: inline-block;
+  font-weight: 400;
+  margin-bottom: 0;
+  font-size: 20px;
+  color: #000000;
+  font-family: "alexandria", sans-serif;
+  flex-grow: 1;
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+}
+
+.how-it-works .step-header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 23px;
+}
+
+/* Triangle number shape */
+.how-it-works .step-number {
+  width: 50px;
+  height: 50px;
+  background: url("/images/Polygon.png") no-repeat center center;
+  background-size: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.how-it-works .step-title {
+  font-size: 25px;
+  font-weight: 700;
+  font-family: "alexandria", sans-serif !important;
+  color: #000000;
+  text-align: start;
+  margin-bottom: 0;
+}
+
+.how-it-works .section-subtitle {
+  font-size: 40px;
+  font-weight: 600;
+  margin-top: 60px;
+  color: #000000;
+  font-family: "alexandria", sans-serif !important;
+  margin-bottom: 0;
+}
+
+.how-it-works .terms-text {
+  font-size: 20px;
+  color: #5d5d5d;
+  font-weight: 400;
+  font-family: "alexandria", sans-serif !important;
+  margin-bottom: 0px;
+  margin-top: 20px;
+  line-height: 40px;
+}
+/* how it work section end */
+/* entrepreneur-section section start*/
+.entrepreneur-section {
+  margin-top: 70px !important;
+}
+
+.entrepreneur-section .section-title {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.4;
+  font-family: "alexandria", sans-serif !important;
+  color: #000000;
+}
+
+.entrepreneur-section .section-description {
+  margin-top: 25px;
+  font-size: 20px;
+  font-weight: 400;
+  color: #5d5d5d;
+  font-family: "alexandria", sans-serif !important;
+  margin-bottom: 0;
+}
+/* KeyBenefits css start */
+
+.keybenefits-container {
+  background-color: #7ec893;
+  padding: 30px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 100%;
+  margin-top: 50px !important;
+}
+
+.keybenefits-container .benefits-header {
+  font-size: 45px;
+  font-weight: 600;
+  color: #ffffff;
+  align-self: flex-start;
+  font-family: "alexandria", sans-serif;
+}
+
+.keybenefits-container .benefits-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  width: 100%;
+}
+
+.keybenefits-container .benefit-box {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.keybenefits-container .benefit-box h3 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: #000000;
+  font-family: "alexandria", sans-serif;
+  font-weight: 600;
+}
+
+.keybenefits-container .benefit-box p {
+  font-size: 20px;
+  color: #363636;
+  font-family: "alexandria", sans-serif;
+  font-weight: 300;
+  margin-top: 30px;
+}
+/* KeyBenefits css end */
+
+/* Responsive Design */
+
+.form-part-title {
+  display: flex;
+  justify-content: space-between;
+}
+.form-custom-margin {
+  margin-top: -380px;
+}
+
+/* 000 */
+.responsive-max-width {
+  max-width: 700px !important;
+  text-align: start !important;
+}
+
+.custom-quote-left {
+  position: absolute;
+  left: -50px;
+  top: -8px;
+}
+
+.custom-quote-right {
+  position: absolute;
+  right: -60px;
+  bottom: 0px;
+}
+.abu-dhabi {
+  .brand-content p {
+    font-size: 55px !important;
+    text-align: left;
+    letter-spacing: 1px;
+  }
+  .quote-left {
+    left: unset;
+    right: 100%;
+  }
+  .responsive-max-width {
+    max-width: unset !important;
+  }
+
+  .quote-wrapper,
+  .responsive-max-width {
+    justify-content: unset !important;
+    align-items: flex-start !important;
+  }
+
+  .custom-dual-right {
+    left: 100%;
+  }
+
+  .form-parts {
+    min-width: 350px;
+  }
+}
+@media (max-width: 1200px) {
+  .abu-dhabi {
+    .quote-img {
+      width: 30px;
+    }
+    .brand-content p {
+      font-size: 30px !important;
+      text-align: left;
+    }
+    .custom-quote-right {
+      position: absolute;
+      right: 0px !important;
+      bottom: 0px;
+    }
+  }
+}
+
+@media (max-width: 1100px) {
+  .form-custom-margin {
+    margin-top: -40%;
+  }
+  .form-parts {
+    padding: 12px !important;
+    min-width: fit-content;
+    width: 270px !important;
+    height: auto !important;
+  }
+  .form-parts .btn-submit {
+    margin-top: 0px !important;
+  }
+}
+@media (max-width: 992px) {
+  .form-part-title {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column !important;
+  }
+  .form-custom-margin {
+    margin-top: unset;
+  }
+  .form-parts {
+    width: 100% !important;
+  }
+  .entrepreneur-section .section-title br {
+    display: none;
+  }
+
+  .responsive-max-width {
+    max-width: none !important;
+    text-align: center !important;
+  }
+  .custom-quote-left {
+    left: -35px;
+    top: -25px;
+  }
+  .custom-quote-right {
+    right: 0px !important;
+    bottom: 0px;
+  }
+  .abu-dhabi {
+    .form-parts {
+      min-width: 100%;
+      padding: 21px !important;
+
+      h2 {
+        font-size: 30px;
+      }
+    }
+    .brand-content h2 {
+      font-size: 45px;
+      text-align: left !important;
+    }
+    .custom-quote-right {
+      position: absolute;
+      right: -40px !important;
+      bottom: 0px;
+    }
+  }
+}
+/* 00 */
+@media (max-width: 768px) {
+  .keybenefits-container .benefits-header {
+    margin-bottom: 20px;
+  }
+  .keybenefits-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .keybenefits-container .benefits-content {
+    grid-template-columns: 1fr;
+  }
+  .how-it-works .step-description {
+    margin-bottom: 25px !important;
+    flex: unset !important;
+    border-radius: 15px !important;
+  }
+  .how-it-works .section-subtitle {
+    margin-top: 30px !important;
+  }
+  .custom-quote-right {
+    right: -50px !important;
+    bottom: 0px;
+  }
+  .how-it-works .step-boxes {
+    margin-top: 0px;
+  }
+  .keybenefits-container .benefit-box p {
+    margin-top: 0px;
+  }
+  .keybenefits-container {
+    border-radius: 15px;
+  }
+  .abu-dhabi {
+    .brand-content h2 {
+      text-align: left !important;
+    }
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+  .entrepreneur-section .section-title {
+    font-size: 22px !important;
+  }
+  .entrepreneur-section .section-description {
+    margin-top: 16px !important;
+    font-size: 16px;
+  }
+  .keybenefits-container {
+    padding: 15px !important;
+  }
+  .keybenefits-container .benefits-header {
+    font-size: 30px;
+    margin-bottom: 10px !important;
+  }
+  .keybenefits-container {
+    margin-top: 20px !important;
+  }
+  .keybenefits-container .benefit-box h3 {
+    font-size: 22px;
+  }
+  .keybenefits-container .benefit-box p {
+    font-size: 16px;
+  }
+  /* how it work */
+  .how-it-works {
+    margin-top: 30px;
+  }
+  .how-it-works .section-title {
+    font-size: 30px;
+  }
+  .how-it-works .step-title {
+    font-size: 22px;
+  }
+  .how-it-works .step-description {
+    padding: 20px;
+    font-size: 16px;
+  }
+  .how-it-works .section-subtitle {
+    font-size: 25px;
+  }
+  .how-it-works .terms-text {
+    font-size: 16px;
+  }
+  .how-it-works .terms-text {
+    line-height: 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .entrepreneur-section {
+    margin-top: 30px !important;
+  }
+  .brand-content p {
+    font-size: 20px !important;
+  }
+  .custom-quote-right {
+    right: 0px !important;
+    bottom: -10px;
+  }
+  .my-custom-title {
+    font-size: 26px !important;
+  }
+  .abu-dhabi {
+    .brand-content p {
+      font-size: 17px !important;
+      text-align: left;
+    }
+  }
+}

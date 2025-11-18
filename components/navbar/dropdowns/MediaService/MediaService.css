@@ -1,0 +1,76 @@
+.media-service-wrapper.service-media {
+  padding: 57px 37px 17px;
+  font-family: "Alexandria", sans-serif;
+
+  ul,
+  li {
+    padding: 0;
+    margin: 0;
+  }
+
+  .media-service-group {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    .media-service-item {
+      color: #fff;
+      background: linear-gradient(#9ecd7c, #b6da9c);
+ 
+      border-radius: 15px;
+      border: 1px solid #fff;
+      width: 100%;
+      padding: 50px 30px 18px;
+      box-shadow: 4px 5px 10px 0px #00000042;
+
+      h5 {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 25px;
+      }
+
+      .starting {
+        display: block;
+        font-size: 14px;
+        font-weight: 300;
+        margin-bottom: 25px;
+      }
+
+      h2 {
+        font-size: 38px;
+        font-weight: 700;
+        margin-bottom: 35px;
+      }
+
+      ul {
+        margin-bottom: 40px;
+
+        li {
+          justify-content: left;
+          margin-bottom: 10px;
+          gap: 5px;
+
+          span {
+            font-weight: 300;
+            font-size: 14px;
+          }
+        }
+      }
+
+      .btn-more button {
+        padding: 10px 15px;
+        font-size: 16px;
+        font-weight: 600;
+        box-shadow: inset 6px 3px 10px #b6d99d, 2px 4px 10px #368176a6;
+      }
+    }
+  }
+
+  .btn-discover {
+    button {
+      background-color: #9dcd7b;
+      color: #fff;
+      box-shadow: 6px 3px 17px 0px #b1cd7b;
+    }
+  }
+}

@@ -1,0 +1,79 @@
+.grapics-main {
+  .quote-left {
+    position: absolute;
+    left: -54px;
+    top: 18px;
+  }
+}
+.bg-gradient-menu {
+  background: linear-gradient(128deg, #80c890, #69c4a2) !important;
+}
+
+.container-graphic {
+  padding: 0 70px;
+}
+
+.graphic-content {
+  margin-top: 56px;
+}
+
+.graphic-content h2 {
+  color: #000000;
+  font-size: 36px;
+  line-height: 72px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 600;
+}
+
+.graphic-content p {
+  font-size: 24px;
+  line-height: 48px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+/* linces card */
+/* hedding custo css */
+.custom-title-page {
+  padding-top: 50px;
+  padding-bottom: 70px;
+}
+.custom-title-page h2 {
+  font-size: 55px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 700;
+  margin: 0;
+  white-space: nowrap;
+  width: auto;
+}
+.custom-title-page .quote-right {
+  position: absolute;
+  right: -30px;
+  bottom: 61px;
+}
+
+.custom-title-page .quote-left {
+  position: absolute;
+  left: -53px;
+  top: -21px;
+}
+
+@media screen and (max-width: 992px) {
+  .graphic-content h2 {
+    font-size: 30px;
+    line-height: normal;
+  }
+  .graphic-content p {
+    line-height: normal;
+    font-size: 20px;
+  }
+  .custom-title-page h2 {
+    white-space: normal;
+  }
+}
+@media screen and (max-width: 600px) {
+  .container-graphic {
+    padding: 0px 14px;
+  }
+}

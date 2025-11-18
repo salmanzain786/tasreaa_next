@@ -1,0 +1,120 @@
+.cardlicence {
+  padding: 0 70px;
+  margin-top: 90px;
+}
+.licencecardgroup {
+  padding: 22px 27px 25px 33px;
+  background: #7ec893;
+  border-radius: 30px;
+}
+
+.licencecard {
+  background-color: #ffffff;
+  border-radius: 15px;
+}
+.licencecard h3 {
+  font-size: 23px;
+  font-weight: 600;
+  color: #000000;
+  font-family: "alexandria", sans-serif;
+}
+.licencecard p {
+  /* margin-top: 85px; */
+  font-size: 19px;
+  line-height: 40.24px;
+  font-family: "alexandria", sans-serif;
+  color: #363636;
+  font-weight: 300;
+  margin-top: 30px;
+}
+
+.graphiclicence-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.left-section p {
+  font-size: 50px;
+  line-height: 59.02px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 600;
+  text-align: start;
+  color: #ffffff;
+  margin-bottom: 0;
+}
+
+.graphiclicence {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 Cards in One Row */
+  gap: 20px; /* Space between cards */
+}
+
+.left-section {
+  border-radius: 10px;
+  text-align: center;
+}
+
+.serviccard {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+.licencecardgroup .row {
+  gap: 20px;
+}
+
+@media screen and (max-width: 1124px) {
+  .left-section p {
+    font-size: 42px;
+    line-height: normal;
+  }
+  .licencecard p {
+    font-size: 15px;
+    line-height: normal;
+    margin-top: 0px;
+  }
+}
+
+@media (max-width: 992px) {
+  .left-section p {
+    margin-bottom: 20px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .left-section p {
+    font-size: 40px;
+  }
+  .licencecardgroup {
+    padding: 22px 27px 17px 17px;
+    border-radius: 15px;
+  }
+  .left-section p {
+    margin-bottom: 15px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .cardlicence {
+    padding: 0 28px;
+    margin-top: 30px;
+  }
+  .left-section p {
+    font-size: 30px;
+    line-height: normal;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .licencecard p {
+    font-size: 16px;
+    line-height: normal;
+  }
+  .licencecardgroup {
+    padding: 12px;
+  }
+  .flex {
+    flex-direction: column;
+  }
+}

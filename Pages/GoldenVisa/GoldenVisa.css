@@ -1,0 +1,380 @@
+.golden-visa .brand-content h2 {
+  font-size: 50px;
+  text-align: left;
+}
+.golden-visa .brand-content p {
+  font-size: 21px !important;
+}
+
+.custom-dual-right {
+  position: absolute;
+  right: 0px;
+  bottom: 30px;
+}
+
+.golden-visa {
+  .quote-left {
+    left: unset;
+    right: 100%;
+  }
+  .responsive-max-width {
+    max-width: unset !important;
+  }
+
+  .quote-wrapper,
+  .responsive-max-width {
+    justify-content: unset !important;
+    align-items: flex-start;
+  }
+
+  .custom-dual-right {
+    left: 100%;
+  }
+
+  .form-parts {
+    min-width: 350px;
+  }
+  .visa-image img {
+    width: 100%;
+    max-width: 300px;
+  }
+  .visa-image {
+    position: absolute;
+    top: -40px;
+    left: 272px;
+  }
+}
+/* enter puter section start */
+.golden-visa .entrepreneur-section .section-title {
+  font-size: 20px;
+  font-weight: 400 !important;
+  line-height: 48px;
+  font-family: "alexandria", sans-serif !important;
+  color: #5d5d5d;
+}
+/* key benifit section */
+.golden-visa {
+  .keybenefits-container .benefits-header {
+    font-size: 35px;
+  }
+  .keybenefits-container .benefit-box p {
+    font-size: 16px;
+  }
+  .keybenefits-container .benefit-box h3 {
+    font-size: 27px;
+  }
+}
+
+.golden-visa {
+  .keybenefits-container .benefits-header {
+    font-size: 45px;
+    font-weight: 600;
+    color: #ffffff;
+    align-self: flex-start;
+    font-family: "alexandria", sans-serif;
+    width: 30%;
+  }
+}
+/* new css */
+.banafitGolden {
+  margin-top: 130px;
+  width: 100%;
+  .banafitGoldenImg {
+    position: relative;
+    .img-banner-visa {
+      width: 100%;
+      border-radius: 20px;
+      height: 150px;
+      object-fit: cover;
+      position: relative;
+      object-position: top;
+    }
+  }
+
+  .positionImg-visa {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    position: absolute;
+    gap: 50px;
+    bottom: 0;
+    left: 15%;
+
+    img {
+      max-width: 300px;
+      width: 100%;
+      object-fit: contain;
+    }
+
+    h4 {
+      font-size: 35px;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 50px;
+      text-shadow: #000000 8px 5px 20px;
+    }
+  }
+}
+
+.noSponsorship {
+  margin-top: 100px;
+  background-image: url("/images/golderVisa4.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 30px;
+  padding: 50px 30px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+
+  h2 {
+    font-size: 40px;
+    font-weight: 900;
+  }
+
+  p {
+    font-size: 20px;
+  }
+}
+
+.banafitCont {
+  margin-top: 50px;
+  .banafitLeft {
+    p {
+      color: #5d5d5d;
+      font-size: 21px;
+    }
+    .gradient-card {
+      background: none;
+      overflow: hidden;
+      padding: 0;
+      .card-title {
+        width: 100%;
+      }
+    }
+  }
+
+  .goldenRight {
+    img {
+      width: 100%;
+      border-radius: 30px;
+    }
+  }
+}
+
+/* Responsive Styling */
+@media screen and (max-width: 1600px) and (min-width: 1300px) {
+  .visa-image img {
+    width: 100%;
+    max-width: 355px !important;
+  }
+  .visa-image {
+    position: absolute;
+    top: -40px;
+    left: 320px !important;
+  }
+  .golden-visa .brand-content p {
+    font-size: 18px !important;
+  }
+}
+@media screen and (max-width: 1360px) and (min-width: 1300px) {
+  .visa-image {
+    position: absolute;
+    top: -15px !important;
+    left: 265px !important;
+  }
+  .visa-image img {
+    width: 100%;
+    max-width: 315px !important;
+  }
+}
+@media (max-width: 1300px) {
+  .golden-visa {
+    .keybenefits-container .benefits-header {
+      font-size: 45px;
+      font-weight: 600;
+      color: #ffffff;
+      align-self: flex-start;
+      font-family: "alexandria", sans-serif;
+      width: unset;
+    }
+  }
+  .golden-visa {
+    .brand-content p {
+      max-width: 600px;
+      text-align: left;
+    }
+    .quote-right {
+      position: absolute;
+      right: 50px;
+      bottom: 10px;
+    }
+    .visa-image img {
+      width: 100%;
+      max-width: 250px;
+    }
+    .visa-image {
+      position: absolute;
+      top: 0px;
+      left: 230px;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .golden-visa {
+    .brand-content h2 {
+      font-size: 45px;
+      text-align: left;
+    }
+    .brand-content p {
+      max-width: 510px;
+      text-align: left;
+    }
+    .quote-img {
+      width: 30px;
+    }
+    .quote-right {
+      position: absolute;
+      right: 100px;
+      bottom: 10px;
+    }
+  }
+  .banafitGolden {
+    .positionImg-visa {
+      gap: 20px;
+      left: 10%;
+
+      h4 {
+        font-size: 25px;
+      }
+    }
+  }
+}
+@media (max-width: 1100px) {
+  .golden-visa {
+    .brand-content h2 {
+      font-size: 37px;
+      text-align: left;
+    }
+  }
+  .golden-visa .entrepreneur-section .section-title {
+    line-height: 30px;
+  }
+}
+
+@media (max-width: 992px) {
+  .golden-visa {
+    .form-parts {
+      min-width: 100%;
+      padding: 21px !important;
+
+      h2 {
+        font-size: 30px;
+      }
+    }
+  }
+  .banafitGolden {
+    .positionImg-visa {
+      gap: 20px;
+      left: 5%;
+
+      img {
+        max-width: 250px;
+      }
+
+      h4 {
+        font-size: 20px;
+      }
+    }
+  }
+  .noSponsorship {
+    flex-direction: column;
+    padding: 20px;
+
+    h2 {
+      font-size: 30px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+}
+
+.req-sec {
+  .benefit-box {
+    h3 {
+      font-size: 26px;
+    }
+    p {
+      font-size: 20px;
+    }
+  }
+}
+@media (max-width: 768px) {
+  .golden-visa {
+    .quote-right {
+      position: absolute;
+      right: 0px;
+      bottom: 0px;
+    }
+    .visa-image {
+      position: absolute;
+      top: 0px;
+      left: 150px;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .golden-visa {
+    .custom-dual-right {
+      left: 88%;
+    }
+    .visa-image {
+      position: absolute;
+      top: 30px;
+      left: 50px;
+    }
+    .brand-content h2 {
+      font-size: 30px;
+    }
+    .visa-image img {
+      max-width: 200px;
+    }
+    .brand-content p {
+      font-size: 18px !important;
+    }
+    .section-title {
+      font-size: 18px !important;
+      line-height: 25px !important;
+    }
+    .keybenefits-container .benefits-header {
+      font-size: 30px;
+    }
+  }
+  .banafitGolden {
+    margin-top: 50px;
+    .positionImg-visa {
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      display: flex;
+      transform: translate(-50%, -50%);
+      justify-content: center;
+      align-items: center;
+
+      img {
+        display: none;
+      }
+
+      h4 {
+        font-size: 20px;
+        margin-bottom: 0;
+        margin: 5px;
+      }
+    }
+  }
+}

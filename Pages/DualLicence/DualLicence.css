@@ -1,0 +1,177 @@
+.my-dual-title {
+  padding-top: 40px;
+  padding-bottom: 50px;
+}
+.custom-dual-right {
+  position: absolute;
+  right: 0px;
+  bottom: 30px;
+}
+
+/* benefit section satart */
+.benefits-container {
+  margin-top: 50px !important;
+}
+
+.benefits-list li {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-weight: 400;
+  font-family: "alexandria", sans-serif;
+  text-align: start;
+  position: relative;
+  padding-left: 20px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.main-section .benefits-list li::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: #000000 !important;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 15px;
+  transform: translateY(0);
+}
+
+.benefits-list li span {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000000;
+  font-family: "alexandria", sans-serif;
+  display: inline-block;
+  white-space: nowrap;
+}
+/* end */
+.custom-flex-remove {
+  flex-grow: unset !important;
+}
+.main-margin-bottom {
+  padding-bottom: 40px !important;
+}
+
+.dual-license {
+  .quote-left {
+    left: unset;
+    right: 100%;
+  }
+  .responsive-max-width {
+    max-width: unset !important;
+  }
+
+  .quote-wrapper,
+  .responsive-max-width {
+    justify-content: unset !important;
+    align-items: flex-start;
+  }
+
+  .custom-dual-right {
+    left: 100%;
+  }
+
+  .form-parts {
+    min-width: 350px;
+  }
+}
+
+/* Responsive Styling */
+@media (max-width: 1200px) {
+  .benefits-title {
+    font-size: 28px;
+  }
+
+  .benefits-list li,
+  .benefits-list li span {
+    font-size: 18px;
+  }
+
+  .dual-license {
+    .brand-content h2 {
+      font-size: 36px;
+      text-align: left;
+    }
+    .quote-img {
+      width: 30px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .benefits-title {
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .benefits-list li,
+  .benefits-list li span {
+    font-size: 20px;
+  }
+  .dual-license {
+    .form-parts {
+      min-width: 100%;
+      padding: 21px !important;
+
+      h2 {
+        font-size: 30px;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits-title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .benefits-title {
+    margin-bottom: 25px;
+  }
+
+  .benefits-list li {
+    flex-direction: column;
+  }
+
+  .how-it-works .section-title {
+    margin-bottom: 30px;
+  }
+
+  .benefits-list li,
+  .benefits-list li span {
+    font-size: 18px;
+  }
+  .dual-license {
+    .cardlicence {
+      margin-top: 30px;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .benefits-container {
+    margin-top: 10px !important;
+  }
+  .benefits-title {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .benefits-list li,
+  .benefits-list li span {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .dual-license {
+    .custom-dual-right {
+      left: 88%;
+    }
+  }
+  .benefits-list li {
+    &::before {
+      top: 11px;
+    }
+  }
+}

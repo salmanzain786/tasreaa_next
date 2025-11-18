@@ -1,0 +1,646 @@
+.mt_30 {
+  margin-top: 30px !important;
+}
+.bg_spase {
+  padding: 0 70px;
+}
+.business-info-content {
+  padding-top: 90px;
+}
+.content-heading {
+  font-size: 20px;
+  font-weight: 400;
+  color: #5d5d5d;
+  line-height: 30px;
+  text-align: justify;
+  font-family: "alexandria", sans-serif !important;
+}
+.content-text {
+  margin-top: 30px;
+}
+
+.benefits-box {
+  background: #edfbf5;
+  border-radius: 30px;
+  padding: 22px 34px 49px;
+}
+
+.benefits-box li {
+  font-size: 22px;
+
+  padding: 5px 0;
+}
+/* Benefits List */
+.benefits-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Benefits List Items */
+.benefits-list li {
+  font-size: 18px;
+  padding: 5px 0;
+  font-weight: 400;
+  color: #5d5d5d;
+  text-align: justify;
+  font-family: "alexandria", sans-serif !important;
+  position: relative;
+  padding-left: 18px;
+  display: flex;
+}
+
+/* Green Dot */
+.benefits-list li::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: #9dcd7b !important;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-right: 5px;
+}
+/* right part */
+.form-part-space .btn-submit {
+  margin-top: 70px;
+}
+
+.form-parts {
+  background: linear-gradient(238deg, #caedb1bc, #b1d795);
+  padding: 25px;
+  border-radius: 30px;
+  border: 1px solid #ecffde;
+  min-width: fit-content;
+  /* height: 100%; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 15px 15px 38px -16px rgba(0, 0, 0, 0.25);
+  h2 {
+    font-family: "Poppins-Bold", sans-serif;
+    font-size: 48px;
+    margin-bottom: 25px;
+    color: #fff;
+  }
+  .form-group {
+    margin-bottom: 22px;
+    .form-control {
+      background-color: transparent;
+      border-radius: 0;
+      box-shadow: none !important;
+      border: none;
+      color: #fff;
+      border-bottom: 1px solid #cbecb5;
+      &::placeholder {
+        font-family: "Poppins-Medium", sans-serif;
+        font-size: 16px;
+        color: #fff;
+      }
+    }
+  }
+}
+.form-check-input:checked {
+  border-color: var(--white) !important;
+}
+.business-form-ui {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  gap: 20px;
+  height: 100%;
+  input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--white);
+    /* Border color */
+    border-radius: 4px;
+    /* Optional: for rounded corners */
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    background-color: transparent !important;
+  }
+  input[type="checkbox"]:checked::after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: transparent;
+    /* No fill color */
+    display: block;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    border-color: white !important;
+  }
+  .form-check {
+    margin-bottom: 7px;
+    margin-left: 30px;
+  }
+  .form-control {
+    color: var(--white) !important;
+  }
+}
+.opti-clr {
+  color: var(--black) !important;
+}
+.btn-submit {
+  text-align: right;
+  button {
+    border-radius: 29px;
+    background-color: #fff;
+    padding: 15px 20px;
+    border: none;
+    font-family: "alexandria", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+  }
+}
+div#overlay {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.349);
+  z-index: 99;
+}
+.list-unstyled {
+  a {
+    color: #fff;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+.thanks {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  h2 {
+    font-family: "Poppins-Bold", sans-serif;
+    margin-bottom: 0;
+  }
+  span {
+    color: #fff;
+    font-weight: 300;
+  }
+}
+/* business info end */
+/* LicenseCards design start */
+/* LicenseCards.css */
+.license-heading {
+  font-size: 35px;
+  font-weight: 700;
+  text-align: start !important;
+  color: #000000;
+  font-family: "alexandria", sans-serif !important;
+  margin-bottom: 20px;
+  margin-top: 60px;
+}
+.license-card {
+  border-radius: 12px;
+  border: none !important;
+  border-radius: 20px !important;
+  height: 100% !important;
+  background: linear-gradient(43.4deg, #8be2db -44.39%, #ffffff 103.03%);
+  box-shadow: -3px 9px 23.9px -13px #00000040;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.image-parant {
+  padding: 10px 25px 0px 25px;
+}
+.license-image {
+  width: 98px;
+  height: 98px;
+  object-fit: contain;
+  filter: drop-shadow(0px 4px 10px rgba(0, 0, 0, 0.8));
+}
+
+.license-title {
+  font-size: 21px;
+  font-weight: 600;
+  font-family: "alexandria", sans-serif !important;
+  color: #000000;
+}
+
+.license-description {
+  font-size: 20px;
+  font-weight: 400;
+  font-family: "alexandria", sans-serif !important;
+  color: #3a3a3a;
+  padding: 16px 25px;
+  /* text-align: justify; */
+}
+
+/* LicenseCards design end */
+/* RequiredDocuments section start */
+/* Container Styling */
+
+.required-documents-container {
+  margin-top: 60px;
+}
+
+/* Title and Description */
+.section-title {
+  font-size: 30px;
+  font-weight: 700;
+  font-family: "alexandria", sans-serif !important;
+  color: #000000;
+  text-align: start;
+}
+
+/* Documents Box */
+.documents-box {
+  background: #edfbf5;
+  padding: 29px 10px 34px 40px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px !important;
+  box-shadow: -3px 9px 23.9px -13px #00000040;
+  margin-top: 40px;
+  padding-left: 40px;
+  padding-top: 25px;
+}
+.section-description {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 20px;
+  text-align: start !important;
+}
+
+.documents-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.documents-header h3 {
+  font-size: 25px;
+  font-weight: 600;
+  color: #2dc5ab;
+  font-family: "alexandria", sans-serif !important;
+}
+
+.documents-content {
+  background: #fff;
+  padding: 20px;
+  max-width: 600px;
+  border-radius: 20px;
+  width: 100%;
+}
+
+/* Document Icon Image */
+.document-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+/* List */
+.documents-list {
+  list-style: none;
+  padding-left: 40px;
+}
+
+.documents-list li {
+  font-size: 20px;
+  padding: 5px 0;
+  font-weight: 400;
+  font-family: "alexandria", sans-serif !important;
+  color: #545454;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-left: 20px;
+  text-align: start;
+}
+
+/* Circular Dot Before List Items */
+.documents-list li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background-color: #9dcd7b;
+  border-radius: 50%;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Responsive */
+/* RequiredDocuments section End */
+/* step Business section start */
+.business-license-container {
+  margin-top: 70px;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: start;
+  font-family: "alexandria", sans-serif !important;
+}
+
+.steps-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.step-box {
+  width: 220px;
+  text-align: center;
+  position: relative;
+}
+
+.step-number {
+  font-size: 200px;
+  font-weight: bold;
+  position: relative;
+  line-height: 1;
+  display: inline-block;
+  color: transparent;
+  width: 100%;
+  text-align: center;
+  overflow: visible;
+}
+
+.step-number::before {
+  content: attr(data-number);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 63%;
+  overflow: hidden;
+  background: linear-gradient(
+    43.35deg,
+    #9dcd7b 1.08%,
+    #7ec791 34.58%,
+    #66c3a4 69.42%,
+    #58c0af 101.58%,
+    #53c0b3 128.39%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 200px;
+  font-weight: 900;
+  font-family: "alexandria", sans-serif !important;
+}
+
+.step-text {
+  font-size: 30px;
+  font-weight: 700;
+  margin-top: -50px;
+  color: #000000;
+  font-family: "alexandria", sans-serif !important;
+}
+/* step Business section end*/
+
+/* enties section start */
+.business-entities-container {
+  margin-top: 70px;
+  width: 80%;
+}
+
+.entities-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 0px;
+  color: #000000;
+  text-align: start !important;
+  font-family: "alexandria", sans-serif !important;
+}
+
+.entities-description {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 24px;
+  text-align: start !important;
+  color: #5d5d5d;
+  font-family: "alexandria", sans-serif !important;
+}
+
+.entities-box {
+  background-color: #f1fdf4;
+  padding: 32px 0 42px 23px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.entities-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+  min-width: 250px;
+}
+
+.entities-list li {
+  padding: 5px 0;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-left: 18px;
+}
+
+.entities-list li::before {
+  content: "•";
+  color: #61b76b;
+  font-size: 30px !important;
+  position: absolute;
+  left: 0;
+}
+/* enties section End */
+
+/* Responsive Design */
+@media (max-width: 1300px) {
+  .bg_spase {
+    padding: 0 30px !important;
+  }
+}
+@media (max-width: 992px) {
+  .step-number {
+    font-size: 150px;
+  }
+
+  .step-number::before {
+    font-size: 150px;
+  }
+
+  .step-text {
+    font-size: 22px;
+  }
+  .respo-class {
+    margin-bottom: 50px !important;
+  }
+  .custom-title-page .quote-left {
+    position: absolute !important;
+    left: -18px !important;
+    top: -21px !important;
+  }
+  .custom-title-page .quote-right {
+    position: absolute !important;
+    right: 30px !important;
+    bottom: 0px !important;
+  }
+  .business-entities-container {
+    margin-top: 70px;
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .license-heading {
+    margin-top: 0px;
+  }
+  .business-info-content {
+    padding-top: 40px;
+  }
+
+  /*license section */
+  .license-heading {
+    font-size: 25px;
+  }
+  /* ruquired start */
+
+  .required-documents-container {
+    padding: 15px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .documents-box {
+    padding: 15px;
+  }
+
+  .documents-header {
+    font-size: 16px;
+  }
+
+  .documents-list li {
+    font-size: 14px;
+  }
+  /* entities start */
+  .entities-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .entities-list {
+    min-width: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .bg_spase {
+    padding: 0 14px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .benefits-box {
+    padding: 15px 0px 20px 10px;
+  }
+  .benefits-box,
+  .content-text {
+    margin-bottom: 20px;
+  }
+  .content-heading {
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 0;
+  }
+  .benefits-list li {
+    font-size: 15px;
+  }
+  .benefits-list li::before {
+    width: 6px;
+    height: 6px;
+  }
+  .business-info-content {
+    padding-top: 30px;
+  }
+  .content-text {
+    margin-top: 20px;
+  }
+  /* required section start*/
+  .required-documents-container {
+    margin-top: 15px;
+  }
+  .documents-list {
+    padding-left: 20px;
+  }
+  .documents-content {
+    padding: 10px;
+  }
+  .title {
+    font-size: 21px;
+  }
+  .business-license-container {
+    margin-top: 30px !important;
+  }
+  .step-text {
+    font-size: 15px !important;
+  }
+  .documents-header h3 {
+    font-size: 20px;
+  }
+
+  .entities-title {
+    font-size: 20px;
+  }
+  .entities-description {
+    font-size: 16px;
+  }
+  .section-description {
+    font-size: 16px;
+  }
+  .documents-box {
+    margin-top: 20px;
+  }
+  /* business */
+  .custom-title-page h2 {
+    font-size: 37px !important;
+  }
+  .custom-title-page .quote-left {
+    position: absolute !important;
+    left: -18px !important;
+    top: -32px !important;
+  }
+  .custom-title-page .quote-right {
+    position: absolute !important;
+    right: 0px !important;
+    bottom: 0px !important;
+  }
+}
+@media (max-width: 320px) {
+  .image-parant {
+    flex-direction: column !important;
+  }
+  .custom-title-page h2 {
+    font-size: 30px !important;
+  }
+  .custom-title-page .quote-right {
+    position: absolute !important;
+    right: 0px !important;
+    bottom: -31px !important;
+  }
+}
+
+/* 0000 */

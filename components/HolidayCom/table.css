@@ -1,0 +1,221 @@
+.table-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: start;
+  font-family: "alexandria", sans-serif !important;
+}
+
+/* .table-box {
+    width: 220px;
+    text-align: center;
+    position: relative;
+} */
+.table-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.tabletext {
+  margin-top: -46px;
+}
+.table-box {
+  text-align: center;
+}
+
+/* First row ma 3 boxes */
+.table-box:nth-child(-n + 4) {
+  width: calc(22% - 40px); /* 4 equal boxes */
+}
+
+/* Second row - 5 boxes */
+.table-box:nth-child(n + 5) {
+  width: calc(20% - 40px);
+}
+
+.table-number {
+  font-size: 140px;
+  font-weight: bold;
+  position: relative;
+  line-height: 1;
+  display: inline-block;
+  color: transparent;
+  width: 100%;
+  text-align: center;
+  overflow: visible;
+}
+
+.table-number::before {
+  content: attr(data-number);
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%);
+  /* width: 100%; */
+  height: 63%;
+  overflow: hidden;
+  background: linear-gradient(
+    43.35deg,
+    #9dcd7b 1.08%,
+    #7ec791 34.58%,
+    #66c3a4 69.42%,
+    #58c0af 101.58%,
+    #53c0b3 128.39%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 140px;
+  font-weight: 900;
+  font-family: "alexandria", sans-serif !important;
+}
+.table-text {
+  font-size: 22px;
+  text-align: center;
+  font-weight: 500;
+  margin-top: -50px;
+  color: #5D5D5D;
+  font-family: "alexandria"!important;
+}
+.holiday-container {
+  margin-top: -50px;
+}
+@media (max-width: 1360px) {
+  .hol-ui {
+    margin-top: -70px;
+    .holiday-container {
+      margin-top: -50px !important;
+    }
+  }
+  .hol-ui {
+    .tabletext {
+      h2 {
+        margin-top: 0;
+      }
+    }
+  }
+}
+@media (max-width: 1200px) {
+  .hol-ui {
+    margin-top: 50px !important;
+    .holiday-container {
+      margin-top: -20px !important;
+    }
+  }
+  .table-box {
+    .table-number {
+      font-size: 110px;
+      &::before {
+        font-size: 110px;
+      }
+    }
+    .table-text {
+      font-size: 15px;
+      padding-top: 10px;
+    }
+  }
+  /* .hol-ui {
+    .table-container {
+      gap: 50px;
+    }
+  } */
+}
+@media (max-width: 1092px) {
+  .holiday-container {
+    margin-top: -20px;
+  }
+  .table-box {
+    .table-number {
+      font-size: 110px;
+      &::before {
+        font-size: 110px;
+      }
+    }
+    .table-text {
+      font-size: 20px;
+      padding-top: 15px;
+    }
+  }
+  .hol-ui {
+    .holiday-container {
+      margin-top: 30px !important;
+    }
+  }
+}
+@media (max-width: 1070px) {
+  .black-box {
+    display: none; /* Remove black box on mobile */
+  }
+  .holiday-container {
+    margin-top: 0px;
+  }
+}
+@media (max-width: 1024px) {
+  /* Tablet */
+  .table-box:nth-child(-n + 4) {
+    width: calc(33.33% - 40px); /* 3 columns */
+  }
+  .table-box:nth-child(n + 5) {
+    width: calc(33.33% - 40px); /* 3 columns in second row */
+  }
+  .holiday-license-container {
+    .table-container {
+      justify-content: flex-start !important;
+    }
+  }
+}
+/* @media (max-width: 992px) {
+    
+} */
+@media (max-width: 768px) {
+  /* Mobile */
+  .table-box {
+    width: calc(50% - 20px); /* 2 columns */
+  }
+  .table-container {
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+  }
+  .table-text {
+    font-size: 17px;
+  }
+  .table-number {
+    font-size: 141px;
+  }
+  .table-number::before {
+    height: 90px;
+  }
+  .table-box {
+    width: 100% !important;
+  }
+  .table-box {
+    .table-number {
+      font-size: 140px;
+      &::before {
+        font-size: 140px;
+      }
+    }
+  }
+}
+@media (max-width: 480px) {
+  /* Small Mobile */
+  .table-box {
+    width: 100%;
+    /* 1 column */
+  }
+  .table-box:nth-child(-n + 4) {
+    width: 100%;
+  }
+  .table-box:nth-child(n + 5) {
+    width: 100%;
+    /* 3 columns in second row */
+  }
+  .black-box {
+    display: none;
+    /* Ensure black box is hidden */
+  }
+}

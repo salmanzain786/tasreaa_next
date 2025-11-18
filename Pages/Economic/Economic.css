@@ -1,0 +1,183 @@
+.economic-custom-title {
+  margin-top: 35px !important;
+}
+
+.economic-quote-right {
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+}
+/* General Section Styles */
+.application-processs {
+  margin-top: 70px;
+}
+.application-processs .step-boxes {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* height: 100%; */
+  margin-top: 30px;
+}
+
+.application-processs .section-title {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 0px;
+  font-family: "alexandria", sans-serif;
+  color: #000000;
+}
+
+.application-processs .step-description {
+  background: #edfbf5;
+  padding: 30px;
+  border-radius: 30px;
+  display: inline-block;
+  font-weight: 400;
+  margin-bottom: 0;
+  font-size: 18px;
+  color: #000000;
+  font-family: "alexandria", sans-serif;
+  flex-grow: 1;
+  display: flex;
+  text-align: start;
+  /* justify-content: center; */
+  margin-top: 20px;
+}
+.step-description ul {
+  padding-left: 10px;
+}
+
+.application-processs .step-header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+/* Triangle number shape */
+.application-processs .step-number {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  min-height: 50px;
+  background: url("/images/Polygon.png") no-repeat center center;
+  background-size: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.application-processs .step-title {
+  font-size: 25px;
+  font-weight: 700;
+  font-family: "alexandria", sans-serif !important;
+  color: #000000;
+  text-align: start;
+  margin-bottom: 0;
+}
+
+.application-processs .section-subtitle {
+  font-size: 40px;
+  font-weight: 600;
+  margin-top: 60px;
+  color: #000000;
+  font-family: "alexandria", sans-serif !important;
+  margin-bottom: 0;
+}
+
+.application-processs .terms-text {
+  font-size: 20px;
+  color: #5d5d5d;
+  font-weight: 400;
+  font-family: "alexandria", sans-serif !important;
+  margin-bottom: 0px;
+  margin-top: 20px;
+  line-height: 40px;
+}
+/* how it work section end */
+/* Bullet Points for List */
+
+.step-list li {
+  list-style-type: disc;
+}
+/* custom css */
+.economic-licence {
+  .quote-left {
+    left: unset;
+    right: 100%;
+  }
+
+  .quote-wrapper,
+  .responsive-max-width {
+    justify-content: unset !important;
+    align-items: flex-start;
+  }
+
+  .custom-dual-right {
+    left: 100%;
+  }
+
+  .form-parts {
+    min-width: 350px;
+  }
+}
+/* custom css */
+@media (max-width: 1200px) {
+  .economic-licence {
+    .brand-content h2 {
+      font-size: 36px;
+      text-align: left;
+    }
+    .quote-img {
+      width: 30px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .application-processs .step-title {
+    font-size: 20px !important;
+  }
+  .application-processs .step-description {
+    padding: 20px;
+  }
+  .application-processs .section-title {
+    font-size: 32px;
+  }
+  .economic-quote-right {
+    position: absolute !important;
+    right: 0px !important;
+    bottom: 0px !important;
+  }
+  .economic-licence{
+    .form-parts {
+      min-width: 100%;
+      padding: 21px !important;
+
+      h2 {
+        font-size: 30px;
+      }
+    }
+  }
+}
+@media (max-width: 576px) {
+  .application-processs .section-title {
+    font-size: 25px;
+  }
+  .application-processs {
+    margin-top: 30px;
+  }
+  .economic-quote-left {
+    position: absolute !important;
+    left: 0px !important;
+    top: 0px !important;
+  }
+  .economic-quote-right {
+    position: absolute !important;
+    right: -25px !important;
+    bottom: -20px !important;
+  }
+}

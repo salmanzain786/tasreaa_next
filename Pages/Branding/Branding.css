@@ -1,0 +1,46 @@
+.brandingWrapper {
+    .branding-quitright {
+        position: absolute;
+        top: 0;
+        right: -50px;
+    }
+    .branding-quitleft {
+        top: 0;
+        left: -75px;
+        position: absolute;
+    }
+}
+.subtitleClass {
+    font-size: 50px !important;
+    font-weight: 100 !important;
+}
+
+@media (max-width: 1200px) {
+    .form-branding{
+        margin-bottom: 30px;
+    }
+}
+@media (max-width: 1100px) {
+    .form-parts.form-branding {
+        width: 100% !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .brandingWrapper {
+        .brand-content h2 {
+            font-size: 24px;
+        }
+        .brand-content p {
+            font-size: 23px !important;
+        }
+        .branding-quitleft {
+            left: -36px;
+            top: 0;
+        }
+        .branding-quitright {
+            top: 0;
+            right: -37px;
+        }
+    }
+}

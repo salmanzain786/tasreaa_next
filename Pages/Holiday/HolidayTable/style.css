@@ -1,0 +1,50 @@
+.holiday-container {
+    padding: 0 70px;
+}
+
+
+.border-title {
+    font-family: "alexandria", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    color: #383838;
+    gap: 10px; /* Space between text and border */
+    white-space: nowrap; /* Prevents title from breaking */
+}
+
+.tabletext h2 {
+    margin-bottom: 0;
+}
+
+.border-title::after {
+    content: "";
+    flex-grow: 1;
+    height: 1px;
+    background-color: #383838;
+    width: 100%;
+}
+@media (max-width: 1400px) {
+    .border-title::after {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 1360px) {
+    .holiday-container {
+        padding: 0 40px;
+    }
+    .tabletext h2 {
+        margin-bottom: 0;
+        margin-top: 50px;
+    }
+   
+}
+
+@media (max-width: 600px) {
+    .holiday-container {
+        padding: 0 14px;
+    }
+   
+}

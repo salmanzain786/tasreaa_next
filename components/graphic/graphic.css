@@ -1,0 +1,134 @@
+.brand-container {
+    padding: 75px 20px 125px 20px;
+}
+
+.flex-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 125px;
+}
+
+.brand-content {
+    text-align: center;
+    color: white;
+    position: relative;
+    max-width: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-content h2 {
+    font-size: 75px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 700;
+    margin: 0;
+}
+
+.brand-content p {
+    font-size: 45px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 200;
+    margin-bottom: 0;
+    color: white !important; 
+}
+
+.quote-img {
+    width: 50px; /* Adjust size as needed */
+    height: auto;
+}
+
+.quote-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.bg-gradient {
+    .quote-left {
+        position: absolute;
+        left: -54px;
+        top: 18px;
+    }
+
+    .quote-right {
+        position: absolute;
+        right: -69px;
+        bottom: 10px;
+    }
+}
+
+@media screen and (max-width: 1300px) {
+    .quote-wrapper {
+        margin-top: 25px;
+    }
+    .flex-container {
+        padding-bottom: 50px;
+    }
+}
+@media screen and (max-width: 992px) {
+    .brand-content h2 {
+        font-size: 45px;
+    }
+    .brand-content p {
+        font-size: 35px;
+    }
+    .quote-wrapper {
+        margin-top: 25px;
+    }
+    .brand-container {
+        padding-bottom: 45px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .brand-content h2 {
+        font-size: 35px;
+    }
+    .branding-quitleft {
+        left: -55px;
+        top: 0;
+    }
+    .branding-quitright {
+        top: 0;
+        right: -57px;
+    }
+    .quote-img {
+        width: 30px;
+        height: auto;
+    }
+    .bg-gradient {
+        .quote-right {
+            right: -34px;
+        }
+        .quote-left {
+            left: -6px;
+            top: 0;
+        }
+    }
+}
+@media screen and (max-width: 464px) {
+    .brand-content h2 {
+        font-size: 25px;
+    }
+    .brand-content p {
+        font-size: 25px;
+    }
+    .quote-wrapper {
+        margin-top: 25px;
+    }
+    .brand-container {
+        padding-bottom: 45px;
+    }
+    .branding-quitleft {
+        left: 0px;
+        top: 0;
+    }
+    .branding-quitright {
+        top: 0;
+        right: 0px;
+    }
+}

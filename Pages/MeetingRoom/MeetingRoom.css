@@ -1,0 +1,126 @@
+select.form-select.fw-bold,
+button.btn.btn-success.text-uppercase.fw-bold.py-2 {
+    height: 60px;
+}
+
+
+.btn-success,
+.bg-success {
+    background: linear-gradient(to right, #94CC81, #58C1AF);
+    border: none !important;
+}
+
+.t-container {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    width: 100%;
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.t-container {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 0;
+    width: 100%;
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+@media (min-width: 1200px) {
+
+    .container {
+        max-width: 1140px;
+    }
+
+    .container {
+        padding-right: 2.5rem !important;
+        padding-left: 2.5rem !important;
+
+    }
+}
+
+@media (min-width: 1400px) {
+
+    .container {
+        max-width: 1650px !important;
+    }
+}
+
+
+.swiper {
+    overflow: visible !important;
+}
+
+.accordion-button::after {
+    display: none;
+}
+
+.accordion-button:not(.collapsed) .bi-plus-lg:before {
+    content: "\F2EA";
+}
+
+.accordion-button {
+    box-shadow: none !important;
+}
+
+.accordion-button:focus {
+    border-color: transparent;
+}
+
+.testimonial-section {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    padding: 60px 0;
+}
+
+
+
+.author-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 2rem;
+}
+
+.author-avatar {
+    width: 50px;
+    height: 50px;
+    background-color: #d1d5db;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+.author-details h6 {
+    margin: 0;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.author-details p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.read-story-btn {
+    background-color: #90c695;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.read-story-btn:hover {
+    background-color: #7bb37f;
+    transform: translateY(-2px);
+}

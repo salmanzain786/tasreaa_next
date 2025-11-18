@@ -1,0 +1,76 @@
+.nav-item {
+  position: relative;
+  list-style: none;
+}
+
+.nav-item a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  text-decoration: none;
+  color: #000;
+}
+
+
+.dropdown-icon {
+  width: 12px;
+  height: 12px;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Rotate icon when dropdown is open */
+.rotate {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  padding: 10px;
+  border-radius: 0 0 30px 30px !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: none;
+}
+
+.nav-item .dropdown-menu {
+  display: block;
+}
+
+.btn-wrapper-ui {
+  background-color: #9dcd7b;
+  border: 1px solid transparent;
+  border-radius: 50px;
+}
+
+.btn-wrapper-ui .btn {
+  padding: 18px 36px;
+  color: white !important;
+  white-space: nowrap;
+  font-size: 18px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 700;
+}
+
+
+.end-icons-wrapper,
+.top-left-wrapper {
+  display: flex;
+  gap: 50px; 
+  align-items: center;
+}
+
+/* ✅ Mobile view (below 768px) */
+@media (max-width: 767px) {
+  .end-icons-wrapper,
+  .top-left-wrapper {
+    flex-direction: column; /* Stack items vertically */
+    gap: 0px !important; /* Reduce spacing for mobile */
+    align-items: center;
+    text-align: center;
+  }
+}

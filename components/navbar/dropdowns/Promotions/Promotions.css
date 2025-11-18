@@ -1,0 +1,104 @@
+.community-wrapper {
+  font-family: "alexandria", sans-serif;
+  .community-group {
+    padding: 55px 76px 0;
+    display: flex;
+    gap: 50px;
+    overflow: hidden;
+    margin-bottom: 50px;
+    .community-item {
+      h5 {
+        font-size: 14px;
+        color: #000000;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+      .uniform {
+        position: relative;
+
+        .btn-more {
+          button {
+            padding: 10px 20px;
+          }
+          position: absolute;
+          right: 10px;
+          bottom: 15px;
+        }
+      }
+      ul {
+        padding-top: 29px;
+        margin-top: 29px;
+        position: relative;
+        width: fit-content;
+        height: 100%;
+        white-space: nowrap;
+        li {
+          a {
+            padding: 0;
+            font-weight: 400;
+            padding-bottom: 5px;
+            font-size: 14px;
+          }
+        }
+
+        &::after {
+          position: absolute;
+          content: "";
+          width: 124px;
+          height: 1px;
+          background-color: #aeaeae;
+          top: 0;
+        }
+      }
+
+      &:not(:last-child) {
+        ul {
+          border-right: 1px solid #aeaeae;
+          padding-right: 50px;
+        }
+      }
+    }
+  }
+
+  ul,
+  li {
+    padding: 0;
+    font-family: "alexandria", sans-serif;
+    margin: 0;
+  }
+
+  .service-indicator {
+    background-image: linear-gradient(
+      0deg,
+      rgba(88, 193, 175, 1) 0%,
+      rgba(157, 205, 123, 1) 100%
+    );
+    box-shadow: 0 4px 28.1px -13px rgb(0, 0, 0, 0.25),
+      inset 14px 10px 26.8px 0 rgba(255, 255, 255, 0.555);
+    padding: 20px;
+    .service-indicator-group {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      color: #ffffff;
+      p {
+        font-size: 14px;
+        margin-bottom: 0;
+      }
+      h5 {
+        font-weight: 700;
+        font-size: 18px;
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+@media (max-width: 1250px) {
+  .community-wrapper {
+    .community-group {
+      padding: 36px 40px 0;
+    }
+  }
+}

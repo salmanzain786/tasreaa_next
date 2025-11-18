@@ -1,0 +1,141 @@
+.testimonial-heading {
+  position: relative;
+  text-align: center;
+  padding: 50px 0;
+}
+
+.testimonial-heading h2 {
+  position: relative;
+  font-size: 48px;
+  font-weight: bold;
+  color: black;
+  z-index: 2; /* Ensure text appears above */
+}
+.testimonial-slider .space-padding {
+  padding: 68px 0px 40px 40px !important;
+}
+
+.quote-icon {
+  position: absolute;
+  background: url("/images/Layer_1.png") no-repeat center;
+  background-size: contain;
+  width: 179px;
+  height: 120px;
+  left: 50%;
+  top: 23px;
+  transform: translateX(-50%);
+  opacity: 4;
+  z-index: 1;
+}
+
+/* card */
+
+.testimonial-container {
+  width: 90%;
+  margin: auto;
+  padding: 50px 0;
+}
+
+.testimonial-card {
+  position: relative;
+  background: #e8f4df;
+  padding: 15px 25px;
+  border-radius: 40px;
+  text-align: center;
+  box-shadow: 13px 18px 25.3px -6px rgba(0, 0, 0, 0.09);
+  overflow: visible;
+  min-height: 280px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.testimonial-badge {
+  position: absolute;
+  top: -59px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #9dcd7b;
+  color: white;
+  font-size: 50px;
+  line-height: 26px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 600;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 11px 31px 0px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.testimonial-content {
+  margin-top: 20px;
+  text-align: start;
+}
+
+.testimonial-feedback {
+    display: -webkit-box !important;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.3;
+    word-break: break-word;
+}
+
+.testimonial-content h4 {
+  margin-top: 22px;
+  font-size: 20px;
+  font-weight: bold;
+  font-family: "alexandria", sans-serif;
+  font-weight: 600;
+  color: #558732;
+}
+
+.testimonial-content p {
+  font-size: 14px;
+  color: #000000;
+  margin-bottom: 18px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 300;
+  margin-top: 27px;
+}
+
+.testimonial-content strong {
+  font-size: 20px;
+  line-height: 26px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 600;
+}
+
+.testimonial-content span {
+  display: block;
+  font-size: 14px;
+  color: #000000;
+  margin-top: 5px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 300;
+  line-height: 26px;
+}
+
+/* Swiper Navigation Buttons */
+.swiper-button-prev,
+.swiper-button-next {
+  color: #76a86f;
+}
+
+/* Swiper Pagination */
+.swiper-pagination-bullet {
+  background: #76a86f;
+}
+
+@media screen and (max-width: 768px) {
+  .ourclient .testimonial-slider {
+    margin-left: 20px !important;
+    margin-right: 0px !important;
+  }
+  
+}

@@ -1,0 +1,170 @@
+
+/* Blur the whole section */
+.blur-section {
+  filter: blur(8px);
+  pointer-events: none; /* disable clicks */
+  position: relative;
+}
+
+/* Coming soon overlay text */
+.coming-soon-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+  z-index: 10;
+}
+
+.vision {
+    padding-top: 70px;
+    font-family: "Alexandria", sans-serif;
+
+    .big-title {
+        font-size: 67px;
+        background: linear-gradient(90deg, #ffffff, #9dcd7b);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: bold;
+        position: relative;
+        filter: drop-shadow(5px 6px 4px #5aae5f);
+    }
+
+    .vision-subtitle {
+        display: flex;
+        align-items: flex-start;
+        gap: 43px;
+        margin-bottom: 70px;
+
+        h5 {
+            font-size: 24px;
+            color: #fff;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        p {
+            color: #fff;
+            font-weight: 200;
+        }
+    }
+
+    .media-service-wrapper {
+        padding: 0;
+        font-family: "Alexandria", sans-serif;
+
+        ul,
+        li {
+            padding: 0;
+            margin: 0;
+        }
+
+        .media-service-group {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+
+            .media-service-item {
+                color: #fff;
+                background: linear-gradient(#9ecd7c, #b6da9c);
+                text-align: center;
+                border-radius: 15px;
+                border: 1px solid #fff;
+                width: 100%;
+                padding: 50px 30px 18px;
+                box-shadow: 4px 5px 10px 0px #00000042;
+
+                h5 {
+                    font-size: 22px;
+                    font-weight: 600;
+                    margin-bottom: 25px;
+                }
+
+                .starting {
+                    display: block;
+                    font-size: 14px;
+                    font-weight: 300;
+                    margin-bottom: 25px;
+                }
+
+                h2 {
+                    font-size: 48px;
+                    font-weight: 700;
+                    margin-bottom: 35px;
+                }
+
+                ul {
+                    margin-bottom: 40px;
+                    text-align: left;
+                    margin-left: 15px;
+
+                    li {
+                        justify-content: center;
+                        margin-bottom: 10px;
+                        gap: 10px;
+
+                        span {
+                            font-weight: 300;
+                            font-size: 17px;
+                        }
+                    }
+                }
+
+                .btn-more button {
+                    padding: 10px 15px;
+                    font-size: 16px;
+                    font-weight: 600;
+                    box-shadow:
+                        inset 2px 4px 9px #9dcd7b,
+                        6px 6px 5.7px -1px #82c057;
+                }
+            }
+        }
+
+        .more-info {
+            text-align: center;
+            color: #fff;
+            margin-top: 45px;
+        }
+
+        .btn-discover {
+            button {
+                box-shadow: 3px 7px 10px #6ebb70;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                font-weight: 500;
+                margin: auto;
+            }
+        }
+    }
+}
+
+@media (max-width: 991px) {
+    .vision {
+        .big-title {
+            font-size: 62px;
+        }
+    }
+
+    .vision-subtitle {
+        flex-direction: column;
+        gap: 15px !important;
+    }
+
+    .vision {
+        .media-service-wrapper {
+            .media-service-group {
+                flex-wrap: wrap !important;
+            }
+        }
+    }
+}
+@media (max-width: 400px) {
+    .vision .vision-subtitle h5 {
+        white-space: unset;
+    }
+}

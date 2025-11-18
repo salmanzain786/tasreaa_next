@@ -1,0 +1,49 @@
+.border-box {
+    display: inline-block;
+    padding: 20px 40px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    border: 4px solid transparent;
+    color: #fff;
+    background: #222;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  /* Create the border effect */
+  .border-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #53c0b3, #769a5c);
+    transition: width 0.8s ease-in-out;
+  }
+  
+  .border-box::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #769a5c, #53c0b3);
+    transition: width 0.8s ease-in-out;
+  }
+  
+  /* On hover, fill the border */
+  .border-box:hover::before,
+  .border-box:hover::after {
+    width: 100%;
+  }
+  
+  /* On scroll, trigger animation */
+  .border-box.animate::before,
+  .border-box.animate::after {
+    width: 100%;
+  }
+  

@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.holding-container {
+    padding: 0 70px;
+}
+.holding-title {
+    margin-top: 50px;
+}
+.holding-title h2 {
+    font-size: 40px;
+    line-height: 48px;
+    color: #000000;
+    font-weight: 600;
+    font-family: "alexandria", sans-serif;
+}
+.holding-title p {
+    font-size: 24px;
+    line-height: 48px;
+    font-family: "alexandria", sans-serif;
+    color: #5d5d5d;
+}
+
+@media (max-width: 1360px) {
+    .holding-container {
+        padding: 0 40px;
+    }
+}
+@media (max-width: 992px) {
+    .holding-container {
+        padding: 0 40px;
+    }
+    .holding-title h2 {
+        font-size: 30px;
+        line-height: normal;
+    }
+    .holding-title p {
+        font-size: 17px;
+        line-height: 48px;
+    }
+    .holiday-content {
+        margin-top: 34px;
+    }
+}
+@media (max-width: 600px) {
+    .holding-container {
+        padding: 0 14px;
+    }
+}
+@media (max-width: 420px) {
+    .holding-title h2 {
+        font-size: 21px;
+        line-height: normal;
+    }
+}

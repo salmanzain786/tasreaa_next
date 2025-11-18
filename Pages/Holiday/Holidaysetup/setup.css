@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bg-holiday {
+  background: linear-gradient(128deg, #8dca85, #6cc5a0) !important;
+  padding-bottom: 125px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+}
+.holiday-group {
+  display: flex;
+}
+
+.holiday-content {
+  margin-top: 104px;
+}
+.holiday-content p {
+  font-size: 17px;
+  line-height: 40px;
+  font-size: 17px;
+  line-height: 40px;
+  color: #5d5d5d;
+  font-family: "alexandria", sans-serif;
+  font-weight: 400;
+}
+/* form part */
+.form-part {
+  /* margin-top: 44px;
+    background: linear-gradient(238deg, #caedb1bc, #b1d795);
+    padding: 25px;
+    border-radius: 30px;
+    border: 1px solid #ecffde;
+    min-width: 350px;
+    display: flex;
+
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 15px 15px 38px -16px rgba(0, 0, 0, 0.25); */
+
+  h2 {
+    font-family: "Poppins-Bold", sans-serif;
+    font-size: 48px;
+    margin-bottom: 25px;
+    color: #fff;
+  }
+
+  .form-group {
+    margin-bottom: 22px;
+
+    .form-control {
+      background-color: transparent;
+      border-radius: 0;
+      box-shadow: none !important;
+      border: none;
+      color: #fff;
+      border-bottom: 1px solid #cbecb5;
+
+      &::placeholder {
+        font-family: "Poppins-Medium", sans-serif;
+        font-size: 16px;
+        color: #fff;
+      }
+    }
+  }
+}
+
+.form-check-input:checked {
+  border-color: var(--white) !important;
+}
+
+.business-form-ui {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  gap: 20px;
+  height: 100%;
+
+  input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--white);
+    /* Border color */
+    border-radius: 4px;
+    /* Optional: for rounded corners */
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    background-color: transparent !important;
+  }
+
+  input[type="checkbox"]:checked::after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: transparent;
+    /* No fill color */
+    display: block;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    border-color: white !important;
+  }
+
+  .form-check {
+    margin-bottom: 7px;
+    margin-left: 30px;
+  }
+
+  .form-control {
+    color: var(--white) !important;
+  }
+}
+
+.opti-clr {
+  color: var(--black) !important;
+}
+
+.form-parts .btn-submit {
+  text-align: right;
+  margin-top: 60px;
+
+  button {
+    border-radius: 29px;
+    background-color: #fff;
+    padding: 15px 20px;
+    border: none;
+    font-family: "alexandria", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+  }
+}
+
+div#overlay {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.349);
+  z-index: 99;
+}
+
+.list-unstyled {
+  a {
+    color: #fff;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.thanks {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  h2 {
+    font-family: "Poppins-Bold", sans-serif;
+    margin-bottom: 0;
+  }
+  span {
+    color: #fff;
+    font-weight: 300;
+  }
+}
+
+@media (max-width: 1360px) {
+  .hoodiday-container {
+    padding: 0px 40px;
+  }
+}
+@media (max-width: 992px) {
+  .holiday-content p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 600px) {
+  .hoodiday-container {
+    padding: 0px 14px;
+  }
+}

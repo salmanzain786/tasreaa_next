@@ -1,0 +1,12 @@
+.web-title-page .quote-right {
+  position: absolute;
+  right: -30px;
+  bottom: 61px;
+}
+
+.web-title-page .quote-left {
+  position: absolute;
+  left: -53px;
+  top: -21px;
+}
+

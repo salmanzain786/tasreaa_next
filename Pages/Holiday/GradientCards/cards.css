@@ -1,0 +1,102 @@
+.gradient-card-container {
+  padding: 0 70px;
+}
+.gradient-card {
+  border-radius: 20px !important;
+  overflow: hidden;
+  background: linear-gradient(
+    262.22deg,
+    rgba(82, 189, 177, 0) 9.77%,
+    rgba(82, 189, 177, 0.0009) 28.18%,
+    rgba(82, 189, 177, 0.0121) 49.66%,
+    rgba(82, 189, 177, 0.0576) 75.75%,
+    rgba(82, 190, 177, 0.1849) 101.83%,
+    rgba(82, 190, 178, 0.4356) 129.45%,
+    rgba(82, 191, 178, 0.9025) 158.6%,
+    #53c0b3 163.2%
+  );
+  padding: 20px;
+  display: flex;
+  height: 100% !important;
+  align-items: center;
+  gap: 15px;
+  height: 100%;
+  border: none !important;
+}
+.icon-container {
+  background-color: white;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gradient-card .card-title {
+  background: #9dcd7b;
+  color: #fff !important;
+  font-weight: bold;
+  border-radius: 25px;
+  box-shadow: 5px 10px 18px #bcddc6;
+
+  padding: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: stretch;
+  width: 50%;
+}
+.card-title h2 {
+  margin-bottom: 0;
+  font-size: 20px;
+  font-weight: 400;
+  font-family: "alexandria", sans-serif;
+}
+.gradient-card p {
+  margin-top: 20px;
+  font-family: "alexandria", sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  margin-bottom: 0;
+}
+.card-title span {
+  width: 51px;
+  height: 51px;
+  min-width: 51px;
+  background: #ffffff;
+  box-shadow: 10px 6px 50px #02760d;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 1360px) {
+  .gradient-card-container {
+    padding: 0 40px;
+  }
+  .tabletext {
+    margin-top: auto;
+  }
+}
+@media (max-width: 992px) {
+  .card-title {
+    flex-direction: column;
+  }
+  .card-title h2 {
+    font-size: 17px;
+    text-align: center;
+  }
+
+  .gradient-card .card-title {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 0;
+    padding: 15px;
+  }
+}
+@media (max-width: 600px) {
+  .gradient-card-container {
+    padding: 0 14px;
+  }
+}

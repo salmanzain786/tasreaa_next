@@ -1,0 +1,300 @@
+.ele-section {
+  h4 {
+    font-family: "alexandria", sans-serif;
+    font-weight: 600;
+    font-size: 36px;
+  }
+  p {
+    color: #5d5d5d;
+    font-family: "alexandria", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+  }
+}
+
+.ourBackCard {
+  background-color: #edfbf5;
+  padding: 22px 22px 22px 40px;
+  border-radius: 20px;
+
+  li {
+    list-style-type: disc;
+    font-size: 24px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 300;
+  }
+}
+
+.ourBack {
+  background-color: #f2f2f2;
+  padding: 20px;
+  border-radius: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+
+  img {
+    border-radius: 9px;
+  }
+
+  h3 {
+    font-size: 32px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 500;
+  }
+  p {
+    font-size: 20px;
+    font-family: "alexandria", sans-serif;
+    margin-top: 15px;
+    font-weight: 400;
+  }
+}
+
+.ourSerForm {
+  .form-part {
+    background: linear-gradient(45deg, #9dcd7b, #9dcd7bd1) !important;
+    min-width: 100%;
+    height: 100%;
+  }
+}
+
+.ourSerSec {
+  h2 {
+    font-size: 40px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 600;
+    margin: 50px 0;
+  }
+}
+
+.ourSerShape {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+  }
+  h5 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 32px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 600;
+    color: var(--white);
+  }
+}
+.shape-ui {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  h4 {
+    font-size: 32px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 600;
+  }
+}
+
+.OurboxUi {
+  height: 100%;
+}
+
+.gra-con {
+  padding-top: 15px;
+  padding-bottom: 30px;
+  margin-left: 30px;
+  h1 {
+    font-size: 80px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 800;
+  }
+  h2 {
+    font-size: 80px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 800;
+    display: inline-block;
+    opacity: 0.6;
+  }
+  p {
+    font-size: 65px;
+    font-family: "alexandria", sans-serif;
+    font-weight: 200;
+    margin-left: 63px;
+  }
+}
+
+/* Media 1200px */
+@media (max-width: 1200px) {
+  .ourBack {
+    h3 {
+      font-size: 26px;
+    }
+    p {
+      font-size: 18px;
+    }
+  }
+  .shape-ui {
+    h4 {
+      font-size: 25px;
+    }
+    .ourSerShape {
+      img {
+        width: 80px !important;
+        height: 80px !important;
+      }
+    }
+  }
+  .gra-con {
+    h1 {
+      font-size: 70px;
+    }
+    h2 {
+      font-size: 70px;
+    }
+    p {
+      font-size: 50px;
+      margin-left: 40px;
+    }
+  }
+}
+
+/* Media 992px */
+@media (max-width: 992px) {
+  .ele-section {
+    h4 {
+      font-size: 26px;
+    }
+    p {
+      font-size: 20px;
+    }
+  }
+  .ourBack {
+    padding: 15px;
+    h3 {
+      font-size: 22px;
+    }
+    p {
+      font-size: 16px;
+    }
+  }
+  .shape-ui {
+    h4 {
+      font-size: 18px;
+    }
+    .ourSerShape {
+      h5 {
+        left: 40%;
+        font-size: 18px;
+      }
+      img {
+        width: 60px !important;
+        height: 60px !important;
+      }
+    }
+  }
+  .ourBackCard {
+    li {
+      font-size: 18px;
+    }
+  }
+
+  .ourSerSec {
+    h2 {
+      font-size: 30px;
+    }
+  }
+  .gra-con {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    h1 {
+      font-size: 45px;
+    }
+    h2 {
+      font-size: 45px;
+    }
+    p {
+      font-size: 35px;
+    }
+  }
+}
+
+/* Media 768px */
+@media (max-width: 768px) {
+  .gra-con {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-left: 0;
+    h1 {
+      font-size: 39px;
+    }
+    h2 {
+      font-size: 39px;
+    }
+    p {
+      font-size: 27px;
+    }
+  }
+}
+
+/* Media 576px */
+@media (max-width: 576px) {
+  .ele-section {
+    h4 {
+      font-size: 22px;
+    }
+    p {
+      font-size: 16px;
+    }
+  }
+  .ourSerShape {
+    img {
+      width: 50px !important;
+      height: 50px !important;
+    }
+  }
+  .ourBackCard {
+    li {
+      font-size: 15px;
+    }
+  }
+  .ourSerSec {
+    h2 {
+      font-size: 25px;
+      margin: 35px 0;
+    }
+  }
+  .gra-con {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    h1 {
+      font-size: 30px;
+    }
+    h2 {
+      font-size: 30px;
+    }
+    p {
+      font-size: 21px;
+      margin-left: 30px;
+    }
+  }
+}
+
+/* Media 400px */
+@media (max-width: 400px) {
+  .gra-con {
+    h1 {
+      font-size: 21px;
+    }
+    h2 {
+      font-size: 21px;
+    }
+    p {
+      font-size: 15px;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+.promotion {
+  .branding-quitleft {
+    right: 100%;
+    left: unset;
+  }
+  .branding-quitright {
+    top: 56%;
+    right: unset;
+    left: 101%;
+  }
+}
+.promotion {
+  .quote-left {
+    position: absolute;
+    left: -54px;
+    top: -10px;
+  }
+}
+
+@media (max-width: 500px) {
+  .promotion {
+    .quote-img {
+      width: 30px;
+    }
+  }
+}

@@ -1,0 +1,442 @@
+  .bg-gradients {
+  background: linear-gradient(
+    212.5deg,
+    #ffffff 1.81%,
+    #b7db9e 100.85%
+  ) !important;
+  padding: 0px 45px 100px;
+  border-bottom-right-radius:30px;
+  border-bottom-left-radius:30px;
+}
+
+/* .custom-main-padding {
+  padding-left: 11px;
+  padding-right: 13px;
+} */
+.business-setup-container {
+  padding-top: 51px;
+}
+.business-title h3 {
+  font-size: 37px;
+  font-weight: 600;
+  color: #000;
+  font-family: "alexandria", sans-serif;
+}
+
+.business-info-main .business-form {
+  padding: 24px 48px;
+  background-color: #9dcd7b;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 500px;
+}
+.business-form-title {
+  font-size: 31px;
+  font-family: "alexandria";
+  font-weight: 600;
+  color: #e4f8d6;
+}
+
+.stepper {
+  display: flex;
+  justify-content: unset !important;
+  align-items: center;
+  position: relative;
+  margin-bottom: 25px !important;
+  margin-top: 30px;
+}
+
+.stepper-item {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.stepper-item.active-step .step-circle {
+  width: 40px;
+  height: 40px;
+}
+
+.step-circle {
+  width: 24px;
+  height: 24px;
+  background: #fff;
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  font-size: 16px;
+  z-index: 2;
+  font-family: "alexandria";
+  cursor: pointer;
+}
+
+.business-info-main .active-step {
+  width: unset;
+  height: unset;
+  font-size: 18px;
+  border: 1px solid white;
+  margin-left: 5px;
+}
+
+.step-line {
+  height: 2px;
+  width: 35px;
+  background: #fff;
+  z-index: 1;
+}
+
+.btn-next {
+  button {
+    padding: 9px 30px !important;
+    font-size: 14px;
+    box-shadow: inset 2px 4px 9px #9dcd7b, 6px 6px 5.7px -1px #82c057;
+  }
+}
+
+.steps-perent {
+  gap: 8px;
+}
+
+.next-btn-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+/* Remove background and icons */
+.custom-select {
+  border: none !important;
+  border-bottom: 1px solid #ffffff !important;
+  width: 60% !important;
+  border-radius: 0 !important;
+  background: none !important;
+  color: #ffffff !important;
+  font-family: "alexandria", sans-serif !important;
+  font-size: 20px;
+  font-weight: 600;
+  padding-bottom: 20px !important;
+  padding: 10px 5px;
+  appearance: none;
+  margin-top: 30px;
+}
+
+/* Focus Effect */
+.custom-select:focus {
+  outline: none;
+  box-shadow: none;
+  border-bottom: 1px solid #ffffff !important;
+}
+
+/* Optional: Hide default dropdown arrow in some browsers */
+.custom-select::-ms-expand {
+  display: none;
+}
+.form-select:focus {
+  border-color: #86b7fe;
+  outline: 0;
+  box-shadow: none !important;
+}
+
+.custom-input {
+  border: none !important;
+  border-bottom: 1px solid #ffffff !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  padding: 10px !important;
+  border-radius: 0 !important;
+  width: 50% !important;
+}
+.custom-input::placeholder {
+  color: #ffffff !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+  font-family: "alexandria", sans-serif !important;
+}
+.business-form-title .thank-you-subtext {
+  font-size: 48px;
+  font-weight: 600 !important;
+  font-family: "alexandria", sans-serif !important;
+  color: #e4f8d6 !important;
+}
+.contact-you-subtext {
+  font-weight: 600 !important;
+  font-family: "alexandria" !important;
+  font-size: 36px;
+}
+
+.prev-btn {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  fill: white;
+}
+
+/* responsive */
+@media (max-width: 1300px) {
+  .step-line {
+    height: 2px;
+    width: 25px;
+  }
+  .bg-gradients {
+    padding: 50px 30px 100px;
+  }
+
+  .business-info-main .business-form {
+    padding: 18px;
+  }
+}
+@media (max-width: 992px) {
+  .business-title h3 {
+    font-size: 25px;
+  }
+  .step-line {
+    height: 2px;
+    width: 20px;
+  }
+  .step-circle {
+    width: 20px;
+    height: 20px;
+  }
+  .stepper-item.active-step .step-circle {
+    width: 30px;
+    height: 30px;
+  }
+
+  .business-info-main .business-form {
+    padding: 18px;
+  }
+  .heading-every-things {
+    margin-top: 50px !important;
+    margin-bottom: 40px !important;
+  }
+}
+@media (max-width: 576px) {
+  .bg-gradients {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .step-circle {
+    width: 18px;
+    height: 18px;
+  }
+  .stepper-item.active-step .step-circle {
+    width: 20px;
+    height: 20px;
+  }
+  .step-circle {
+    font-size: 12px;
+  }
+  .business-form-title {
+    font-size: 25px;
+  }
+  .business-info-main .business-form {
+    min-height: auto;
+  }
+  .heading-title {
+    font-size: 25px !important;
+  }
+  .heading-subtitle {
+    font-size: 15px !important;
+  }
+  .bg-gradients {
+    padding-top: 24px !important;
+    padding-bottom: 30px !important;
+  }
+  .heading-every-things {
+    margin-top: 15px !important;
+    margin-bottom: 40px !important;
+  }
+}
+@media (max-width: 464px) {
+  .step-circle {
+    width: 12px;
+    height: 12px;
+  }
+  .stepper-item.active-step .step-circle {
+    width: 15px;
+    height: 15px;
+  }
+  .step-circle {
+    font-size: 8px;
+  }
+  .steps-perent {
+    gap: 3px;
+  }
+  .step-line {
+    width: 10px;
+  }
+  .heading-every-things {
+    margin-top: 10px !important;
+    margin-bottom: 30px !important;
+  }
+}
+
+/* 00 */
+.visa-counter {
+  background-color: #b6e197;
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 5px 15px;
+  width: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.visa-counter::before,
+.visa-counter::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 1px;
+  height: 100%;
+  background-color: white;
+  transform: translateY(-50%);
+}
+
+.visa-counter::before {
+  left: 35%;
+}
+
+.visa-counter::after {
+  right: 35%;
+}
+
+.visa-counter button {
+  background-color: transparent;
+  border: 1px solid white;
+  background-color: #ffffff;
+  border-radius: 50%;
+  color: #d9d9d9;
+  font-size: 25px;
+  font-weight: 600;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.visa-count {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Gallery section css get-every-things-main */
+.heading-every-things {
+  margin-top: 80px;
+  margin-bottom: 70px;
+}
+.gallery-container {
+  display: flex;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  height: 300px; /* Adjust height as needed */
+  border-radius: 20px;
+  transition: width 0.5s ease-in-out;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.image-title {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+
+}
+
+.heading-title {
+  font-size: 37px;
+  font-weight: 600;
+  color: #000000;
+  font-family: "alexandria", sans-serif;
+}
+
+.heading-subtitle {
+  font-size: 22px;
+  font-weight: 400;
+  color: #000000;
+  font-family: "alexandria", sans-serif;
+}
+
+/* Gallery section css get-every-things-main */
+.heading-every-things {
+  margin-top: 80px;
+  margin-bottom: 70px;
+}
+.gallery-container {
+  display: flex;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  height: 300px; /* Adjust height as needed */
+  border-radius: 20px;
+  transition: width 0.5s ease-in-out;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.image-title {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+}
